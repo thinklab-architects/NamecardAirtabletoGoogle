@@ -1,0 +1,5 @@
+{
+  "name": "Airtable to Google Contacts Sync",
+  "description": "An application to automatically sync contact information from an Airtable base to your Google Contacts. Configure your Airtable details, map the fields, and sync your contacts with a single click.",
+  "requestFramePermissions": []
+}
